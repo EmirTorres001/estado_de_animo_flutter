@@ -25,11 +25,11 @@ class _HomeScreenState extends State<HomeScreen> {
         items: const <BottomNavigationBarItem>[
           BottomNavigationBarItem(
             icon: Icon(Icons.add_reaction),
-            label: 'Registrar',
+            label: 'REGISTRAR',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.analytics),
-            label: 'Análisis',
+            label: 'ANALISIS',
           ),
         ],
         currentIndex: _selectedIndex,

@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
     final Color primaryColor = Colors.teal;
 
     return MaterialApp(
-      title: 'Monitor de Ánimo',
+      title: 'MONUTOR DE ANIMO',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         primarySwatch: primaryColor as MaterialColor,

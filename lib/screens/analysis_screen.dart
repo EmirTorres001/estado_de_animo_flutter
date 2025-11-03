@@ -40,13 +40,13 @@ class _AnalysisScreenState extends State<AnalysisScreen> {
             if (snapshot.connectionState == ConnectionState.waiting) {
               return Center(child: CircularProgressIndicator());
             } else if (snapshot.hasError) {
-              return Center(child: Text('Ocurrió un error.'));
+              return Center(child: Text('ERROR . . .'));
             } else if (!snapshot.hasData || snapshot.data!.isEmpty) {
               return Center(
                 child: Padding(
                   padding: const EdgeInsets.all(24.0),
                   child: Text(
-                    'Registra tu primer día para ver tu análisis.',
+                    'Registra Un Dia Para Ver El Analsisi.',
                     textAlign: TextAlign.center,
                     style: Theme.of(context).textTheme.titleLarge,
                   ),

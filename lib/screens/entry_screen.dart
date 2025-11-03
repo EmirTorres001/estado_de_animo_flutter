@@ -192,7 +192,7 @@ class _EntryScreenState extends State<EntryScreen> {
               SizedBox(height: 40),
               ElevatedButton(
                 onPressed: _saveEntry,
-                child: Text('Guardar Registro'),
+                child: Text('GUARDAR REGISTRO'),
                 style: ElevatedButton.styleFrom(
                   padding: EdgeInsets.symmetric(vertical: 16),
                   textStyle: TextStyle(
